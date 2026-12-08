@@ -11,7 +11,7 @@ var shotiko = new Developer
     Role = "Software Developer",
     Languages = ["C#", "Python", "SQL"],
     Focus = "Backend Development",
-    Projects = ["CRS", "CbC", "CTS File Preparation Tool"]
+    Projects = ["CRS", "CBCR", "ReservationApp"]
 };
 ```
 
